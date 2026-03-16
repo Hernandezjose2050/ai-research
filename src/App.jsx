@@ -7,7 +7,7 @@ function App() {
   return (
     <>
       <Header />
-      <main style={{ paddingTop: '70px' }}>
+      <main style={{ paddingTop: '60px' }}>
         <Hero />
         <ResearchSection />
       </main>
